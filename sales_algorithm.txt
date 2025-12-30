@@ -2,7 +2,7 @@ Initialize totalSales = 0
 Initialize maxSales = 0
 
 For each product in salesData:
-  totalSales = totalSales + productSales
+  totalSales = totalSales + productSales * 1
 
   If productSales > maxSales:
    maxSales = productSales
