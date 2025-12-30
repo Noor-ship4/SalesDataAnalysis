@@ -1,0 +1,11 @@
+Initialize totalSales = 0
+Initialize maxSales = 0
+
+For each product in salesData:
+  totalSales = totalSales + productSales
+
+  If productSales > maxSales:
+   maxSales = productSales
+
+Display totalSales
+Display maxSales
